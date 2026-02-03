@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+*.pdb
+*.egg-info/
+*.egg
+*.env
+.env
+venv/
+ENV/
+env/
+
+# Django
+*.sqlite3
+db.sqlite3
+/static/
+/media/
+
+# VSCode
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Test/coverage
+.coverage
+htmlcov/
+*.cover
+*.py,cover
+
+# Misc
+*.bak
+*.swp
+*.swo
+
+# Ignore loadgen results
+loadgen_results.json
